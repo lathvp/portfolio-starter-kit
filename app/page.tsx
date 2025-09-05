@@ -11,7 +11,7 @@ export default function Page() {
         Vim's keystroke commands and tabs' flexibility for personal viewing
         preferences. This extends to my support for static typing, where its
         early error detection ensures cleaner code, and my preference for dark
-        mode, which eases long coding sessions by reducing eye strain.`}
+        mode, which eases long coding sessions by reducing eye strain.Burat heheheh`}
       </p>
       <div className="my-8">
         <BlogPosts />
